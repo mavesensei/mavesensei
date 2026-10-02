@@ -58,11 +58,4 @@ Open source CLI tool for smart conventional commit messages.
 [![PyPI](https://img.shields.io/pypi/v/commitcraft-cli.svg)](https://pypi.org/project/commitcraft-cli/)
 [![GitHub](https://img.shields.io/github/stars/mavesensei/commitcraft?style=social)](https://github.com/mavesensei/commitcraft)
 
-### Job Tracker
-Production-ready job tracking platform.
-* FastAPI + Next.js architecture
-* JWT authentication (refresh token flow)
-* Redis caching & rate limiting
-* PostgreSQL + Docker
-
-https://jobtracker-hub.vercel.app
+https://arachnest.com
