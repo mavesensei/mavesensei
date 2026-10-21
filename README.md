@@ -1,61 +1,17 @@
 # Hıdır (mavesensei)
-**Data Engineer · Backend Developer · Developer Tools**
+**Software Developer · AI Engineer · Co-Founder of Arachnest**
 
-I build **production-grade data pipelines, backend systems, and developer tools** — from OCR-based data extraction to scalable APIs and AI-powered CLI utilities.
-
----
-
-## What I Do
-
-* Build **end-to-end ETL/ELT pipelines**
-* Extract structured data from **PDFs using OCR & parsing**
-* Develop **high-performance backend APIs**
-* Build **open source developer tools** used by the community
-* Design **scalable and fault-tolerant systems**
-
----
+I build backend systems, data pipelines, and AI-powered developer tools, with a focus on practical engineering, performance, and efficient system design.
 
 ## Tech Stack
-
-### Languages
-`Python` `SQL` `C#` `Java` `C/C++`
-
-### Backend & APIs
-`FastAPI` `.NET 8` `REST API` `SQLAlchemy`
-
-### Data Engineering
-`ETL / ELT` `Pandas` `pdfplumber` `Tesseract OCR`
-
-### Databases & Cache
-`PostgreSQL` `MSSQL` `Redis`
-
-### AI & LLM
-`Ollama` `OpenAI API` `Anthropic API` `Prompt Engineering` `LLM Pipelines`
-
-### Infrastructure
-`Docker` `Linux` `Git` `Vercel` `Upstash`
-
----
-
-## Core Competencies
-
-`Pipeline Orchestration` `Data Validation` `OCR & PDF Extraction`
-`JWT / OAuth2 Auth` `Redis Caching` `Clean Architecture`
-`Docker Deployment` `CI/CD` `Database Optimization`
-`LLM Integration` `Developer Tooling` `Open Source`
-
----
+**Languages:** Python, SQL, C#, Java, C/C++
+**Backend:** FastAPI, .NET, REST APIs, SQLAlchemy
+**Data:** ETL/ELT, Pandas, OCR, PDF Extraction
+**Infrastructure:** PostgreSQL, MSSQL, Redis, Docker, Linux
+**AI:** OpenAI, Anthropic, Ollama, LLM Pipelines
 
 ## Featured Projects
 
-### commitcraft
-Open source CLI tool for smart conventional commit messages.
-* Two-tier pipeline: rule engine first, LLM only when needed
-* Context minimization — sends ~500 tokens instead of thousands
-* Provider agnostic: Ollama (free), OpenAI, Anthropic, Gemini
-* 141 tests, published on PyPI
+**[commitcraft](https://github.com/mavesensei/commitcraft)** — An open-source CLI for intelligent conventional commit messages, featuring a rule-first, provider-agnostic AI pipeline. Published on PyPI with 141 tests.
 
-[![PyPI](https://img.shields.io/pypi/v/commitcraft-cli.svg)](https://pypi.org/project/commitcraft-cli/)
-[![GitHub](https://img.shields.io/github/stars/mavesensei/commitcraft?style=social)](https://github.com/mavesensei/commitcraft)
-
-https://arachnest.com
+**[Arachnest](https://arachnest.com)** — Building persistent memory infrastructure for AI agents.
